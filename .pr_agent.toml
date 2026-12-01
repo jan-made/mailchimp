@@ -1,6 +1,6 @@
 # PR-Agent settings for this repository. PR-Agent reads this file from the
 # default branch (master).
-# Options: https://github.com/The-PR-Agent/pr-agent/blob/v0.50.0/pr_agent/settings/configuration.toml
+# Options: https://github.com/The-PR-Agent/pr-agent/blob/v0.51.0/pr_agent/settings/configuration.toml
 
 [github_app]
 # Review draft pull requests too, and run /describe and /review again after each push by a person.
@@ -41,10 +41,7 @@ Compatibility:
 """
 
 [pr_code_suggestions]
-# Publish only suggestions scored 5 or higher (0-10).
-suggestions_score_threshold = 5
-# Drop a suggestion whose score could not be computed; the default 7 would publish it.
-score_on_reflection_failure = 4
+# /review adds these instructions to its own.
 extra_instructions = "Prefer existing project helpers and patterns over new abstractions."
 
 [ignore]
