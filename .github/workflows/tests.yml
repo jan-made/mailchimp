@@ -11,8 +11,12 @@ on:
     - cron: "0 8 * * 1"
 
 # The runner image ships an outdated PHP 8.3, which roave/security-advisories rejects.
+# setup-php treats Blacksmith runners as self-hosted and installs PHP through apt,
+# which can stall until the step fails. use_builds_cache makes it download the
+# prebuilt PHP builds from GitHub instead.
 env:
   update: true
+  use_builds_cache: true
 
 jobs:
   test85:
