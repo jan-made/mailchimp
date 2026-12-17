@@ -152,7 +152,7 @@ final class Request
         }
 
         $response = $this->httpClient->request(
-            $method,
+            strtoupper($method),
             $this->apiUrl . $endpointPath,
             $mergedRequestOptions
         );
